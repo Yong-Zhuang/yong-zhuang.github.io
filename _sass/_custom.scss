@@ -1,0 +1,141 @@
+// ==================================================
+// Custom Typography
+// ==================================================
+
+:root {
+  --custom-heading-color: #1f2937;
+  --custom-body-color: #374151;
+}
+
+html[data-theme="dark"] {
+  --custom-heading-color: #f3f4f6;
+  --custom-body-color: #d1d5db;
+}
+
+// Body text
+
+body {
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+// Content text
+
+.post {
+  p,
+  li {
+    color: var(--custom-body-color);
+  }
+}
+
+// Common heading styles
+
+.post {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: var(--custom-heading-color);
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+    margin-top: 1.75rem;
+    margin-bottom: 0.75rem;
+  }
+
+  h3 {
+    font-size: 1.25rem;
+    margin-top: 1.25rem;
+    margin-bottom: 0.5rem;
+  }
+
+  h4 {
+    font-size: 1.125rem;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  h5 {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  h6 {
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+  }
+}
+
+// Project cards
+
+.card {
+  .card-title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+  }
+
+  .card-subtitle {
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-top: 0;
+  }
+
+  .card-text {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+}
+
+// Horizontal separators
+
+hr {
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.post-header {
+  .post-title {
+    font-size: 2rem;
+  }
+}
+
+.post-header .post-title .font-weight-bold {
+  font-weight: 700;
+}
+
+.post-header .post-title:has(.font-weight-bold) {
+  font-size: 2.5rem;
+  font-weight: 300;
+}
+
+// Mobile typography
+
+@media (max-width: 576px) {
+  .post {
+    h1 {
+      font-size: 1.75rem;
+    }
+
+    h2 {
+      font-size: 1.375rem;
+    }
+
+    h3 {
+      font-size: 1.125rem;
+    }
+  }
+}

@@ -1,11 +1,10 @@
 ---
-layout: cv
-permalink: /cv/
+layout: page
 title: CV
-nav: false
-nav_order: 5
-cv_pdf: cv.pdf # you can also use external links here
-description: 
-toc:
-  sidebar: left
+permalink: /cv/
+nav: true
+nav_order: 6
+redirect: /assets/pdf/cv.pdf
 ---
+
+[View or download my curriculum vitae]({{ '/assets/pdf/cv.pdf' | relative_url }})

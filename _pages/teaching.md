@@ -2,36 +2,41 @@
 layout: page
 permalink: /teaching/
 title: Teaching
-description: Courses I have taught or am teaching
+description: Undergraduate and graduate courses at Grand Valley State University.
 nav: true
-nav_order: 6
+nav_order: 4
 ---
 
-#### Grand Valley State University
+## Undergraduate Courses
 
-- Winter 2026
-  - [CIS 371: Web Application Programming](https://gvsu-cis371.github.io/)
-  - [CIS 658: Web Architectures](https://gvsu-cis658.github.io/)
+### CIS 371: Web Application Programming
 
-- Fall 2025
-  - CIS 371: Web Application Programming
-  - CIS 635: Knowledge Discovery and Data Mining
+<p class="course-semesters">
+Winter 2026, Fall 2025, Winter 2025, Fall 2024, Winter 2024, Fall 2023
+</p>
 
-- Winter 2025
-  - CIS 371: Web Application Programming
-  - CIS 635: Knowledge Discovery and Data Mining
+### [CIS 437: Cloud Computing](https://gvsu-cis437.github.io/)
 
-- Fall 2024
-  - CIS 371: Web Application Programming
-  - CIS 635: Knowledge Discovery and Data Mining
+<p class="course-semesters">
+Winter 2027 (Upcoming), Fall 2026
+</p>
 
-- Spring/Summer 2024
-  - CIS 635: Knowledge Discovery and Data Mining
+## Graduate Courses
 
-- Winter 2024
-  - CIS 371: Web Application Programming
-  - CIS 635: Knowledge Discovery and Data Mining
+### CIS 635: Knowledge Discovery and Data Mining
 
-- Fall 2023
-  - CIS 371: Web Application Programming
-  - CIS 635: Knowledge Discovery and Data Mining
+<p class="course-semesters">
+Winter 2027 (Upcoming), Fall 2025, Winter 2025, Fall 2024, Spring/Summer 2024, Winter 2024, Fall 2023
+</p>
+
+### CIS 658: Web Architectures
+
+<p class="course-semesters">
+Winter 2026
+</p>
+
+### [CIS 678: Machine Learning](https://gvsu-cis678.github.io/)
+
+<p class="course-semesters">
+Fall 2026
+</p>
