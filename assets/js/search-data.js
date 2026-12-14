@@ -16,68 +16,82 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/news/";
           },
-        },{id: "nav-publications",
+        },{id: "dropdown-research-overview",
+              title: "Research Overview",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "";
+              },
+            },{id: "dropdown-lt-a-class-quot-nav-link-quot-href-quot-https-mogao-lab-github-io-vista-quot-target-quot-blank-quot-gt-vista-lt-a-gt",
+              title: "&lt;a class=&quot;nav-link&quot; href=&quot;https://mogao-lab.github.io//vista/&quot; target=&quot;_blank&quot;&gt;VISTA&lt;/a&gt;",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "";
+              },
+            },{id: "dropdown-lt-a-class-quot-nav-link-quot-href-quot-https-mogao-lab-github-io-hope-quot-target-quot-blank-quot-gt-hope-lt-a-gt",
+              title: "&lt;a class=&quot;nav-link&quot; href=&quot;https://mogao-lab.github.io//hope/&quot; target=&quot;_blank&quot;&gt;HOPE&lt;/a&gt;",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "";
+              },
+            },{id: "dropdown-lt-a-class-quot-nav-link-quot-href-quot-https-mogao-lab-github-io-floodcast-quot-target-quot-blank-quot-gt-floodcast-lt-a-gt",
+              title: "&lt;a class=&quot;nav-link&quot; href=&quot;https://mogao-lab.github.io//floodcast/&quot; target=&quot;_blank&quot;&gt;Floodcast&lt;/a&gt;",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "";
+              },
+            },{id: "dropdown-lt-a-class-quot-nav-link-quot-href-quot-https-mogao-lab-github-io-shield-quot-target-quot-blank-quot-gt-shield-lt-a-gt",
+              title: "&lt;a class=&quot;nav-link&quot; href=&quot;https://mogao-lab.github.io//shield/&quot; target=&quot;_blank&quot;&gt;SHIELD&lt;/a&gt;",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "";
+              },
+            },{id: "dropdown-lt-a-class-quot-nav-link-quot-href-quot-https-mogao-lab-github-io-visionx-quot-target-quot-blank-quot-gt-visionx-lt-a-gt",
+              title: "&lt;a class=&quot;nav-link&quot; href=&quot;https://mogao-lab.github.io//visionx/&quot; target=&quot;_blank&quot;&gt;VISIONX&lt;/a&gt;",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "";
+              },
+            },{id: "dropdown-lt-a-class-quot-nav-link-quot-href-quot-https-mogao-lab-github-io-capstones-quot-target-quot-blank-quot-gt-student-projects-lt-a-gt",
+              title: "&lt;a class=&quot;nav-link&quot; href=&quot;https://mogao-lab.github.io//capstones/&quot; target=&quot;_blank&quot;&gt;Student Projects&lt;/a&gt;",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "";
+              },
+            },{id: "nav-publications",
           title: "Publications",
           description: "An up-to-date list is available on my Google Scholar.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "dropdown-lt-a-class-quot-nav-link-quot-href-quot-https-iadsl-github-io-vista-quot-target-quot-blank-quot-gt-vista-lt-a-gt",
-              title: "&lt;a class=&quot;nav-link&quot; href=&quot;https://iadsl.github.io/vista/&quot; target=&quot;_blank&quot;&gt;VISTA&lt;/a&gt;",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "";
-              },
-            },{id: "dropdown-lt-a-class-quot-nav-link-quot-href-quot-https-iadsl-github-io-hope-quot-target-quot-blank-quot-gt-hope-lt-a-gt",
-              title: "&lt;a class=&quot;nav-link&quot; href=&quot;https://iadsl.github.io/hope/&quot; target=&quot;_blank&quot;&gt;HOPE&lt;/a&gt;",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "";
-              },
-            },{id: "dropdown-lt-a-class-quot-nav-link-quot-href-quot-https-iadsl-github-io-floodcast-quot-target-quot-blank-quot-gt-floodcast-lt-a-gt",
-              title: "&lt;a class=&quot;nav-link&quot; href=&quot;https://iadsl.github.io/floodcast/&quot; target=&quot;_blank&quot;&gt;Floodcast&lt;/a&gt;",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "";
-              },
-            },{id: "dropdown-lt-a-class-quot-nav-link-quot-href-quot-https-iadsl-github-io-shield-quot-target-quot-blank-quot-gt-shield-lt-a-gt",
-              title: "&lt;a class=&quot;nav-link&quot; href=&quot;https://iadsl.github.io/shield/&quot; target=&quot;_blank&quot;&gt;SHIELD&lt;/a&gt;",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "";
-              },
-            },{id: "dropdown-lt-a-class-quot-nav-link-quot-href-quot-https-iadsl-github-io-visionx-quot-target-quot-blank-quot-gt-visionx-lt-a-gt",
-              title: "&lt;a class=&quot;nav-link&quot; href=&quot;https://iadsl.github.io/visionx/&quot; target=&quot;_blank&quot;&gt;VISIONX&lt;/a&gt;",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "";
-              },
-            },{id: "dropdown-lt-a-class-quot-nav-link-quot-href-quot-https-iadsl-github-io-capstones-quot-target-quot-blank-quot-gt-students-39-projects-lt-a-gt",
-              title: "&lt;a class=&quot;nav-link&quot; href=&quot;https://iadsl.github.io/capstones/&quot; target=&quot;_blank&quot;&gt;Students&#39; Projects&lt;/a&gt;",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "";
-              },
-            },{id: "nav-interests",
-          title: "Interests",
-          description: "Courses I have taught or am teaching",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/interests/";
-          },
         },{id: "nav-teaching",
           title: "Teaching",
-          description: "Courses I have taught or am teaching",
+          description: "Undergraduate and graduate courses at Grand Valley State University.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/teaching/";
+          },
+        },{id: "nav-lab",
+          title: "Lab",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/https:/mogao-lab.github.io/";
+          },
+        },{id: "nav-cv",
+          title: "CV",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
           },
         },{id: "post-a-post-with-image-galleries",
       
@@ -544,6 +558,15 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-i-joined-the-ieee-international-conference-on-big-data-ieee-bigdata-2026-as-a-program-committee-member",
           title: 'I joined The IEEE International Conference on Big Data (IEEE BigData 2026) as...',
+          description: "",
+          section: "News",},{id: "news-i-am-pleased-to-serve-as-a-program-committee-member-for-the-full-research-track-of-the-35th-acm-international-conference-on-information-and-knowledge-management-cikm-2026",
+          title: 'I am pleased to serve as a Program Committee Member for the Full...',
+          description: "",
+          section: "News",},{id: "news-i-joined-the-ieee-international-conference-on-data-mining-icdm-2026-as-a-program-committee-member",
+          title: 'I joined The IEEE International Conference on Data Mining (ICDM 2026) as a...',
+          description: "",
+          section: "News",},{id: "news-i-am-pleased-to-serve-as-a-program-committee-member-for-the-applied-research-track-of-the-35th-acm-international-conference-on-information-and-knowledge-management-cikm-2026",
+          title: 'I am pleased to serve as a Program Committee Member for the Applied...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',

@@ -1,4 +1,3 @@
-
 I am an Assistant Professor in the School of Computing at Grand Valley State University, specializing in machine learning and data mining.
 
 My research focuses on applied machine learning, with an emphasis on spatio-temporal analysis, time series forecasting, and causal analysis for feature selection. I develop methods to enhance predictive modeling and improve data-driven decision-making across various domains.
