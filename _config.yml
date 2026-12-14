@@ -9,9 +9,14 @@ last_name: Zhuang
 email: yong.zuang@gvsu.edu
 contact_note: >
   You can even add a little note about which of these is the best way to reach you.
+
+
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   The personal website of Yong Zhuang.
+
+
 footer_text: >
+
 
 keywords: GVSU CoC # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)

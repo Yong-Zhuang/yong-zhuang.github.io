@@ -6,19 +6,18 @@ body:
     attributes:
       value: >
         Before you go any further. Is this really a **🐛 bug**?
+        
+        If it's a question about how al-folio works, have a look at our [documentation](https://github.com/alshedivat/al-folio/blob/main/README.md), [frequently asked questions](https://github.com/alshedivat/al-folio/blob/main/FAQ.md), [past questions](https://github.com/alshedivat/al-folio/discussions/categories/q-a), or [ask a question](https://github.com/alshedivat/al-folio/discussions/new?category=q-a).
 
-        If it's a question about how al-folio works, have a look at our [documentation](https://github.com/alshedivat/al-folio/blob/main/README.md),
-        [frequently asked questions](https://github.com/alshedivat/al-folio/blob/main/FAQ.md),
-        [past questions](https://github.com/alshedivat/al-folio/discussions/categories/q-a),
-        or [ask a question](https://github.com/alshedivat/al-folio/discussions/new?category=q-a).
 
   - type: checkboxes
     id: requirements
     attributes:
       label: Have you checked that your issue isn't already filed?
       description: >
-        Please check if somebody else has already filed the same issue.
-        If you find a similar issue, please add a 👍 reaction or comment on the original post.
+        Please check if somebody else has already filed the same issue. If you find a similar issue, please add a 👍 reaction or comment on the original post.
+
+
       options:
         - label: I read through [FAQ](https://github.com/alshedivat/al-folio/blob/main/FAQ.md) and searched through the [past issues](https://github.com/alshedivat/al-folio/issues), none of which addressed my issue.
           required: true
@@ -52,6 +51,8 @@ body:
       label: Error messages and logs
       description: >
         Provide any error messages and/or logs
+
+
       placeholder: "Copy the complete error messages and logs"
       value: |
         ```

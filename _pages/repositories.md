@@ -19,9 +19,7 @@ nav_order: 4
 
 ---
 
-{% if site.repo_trophies.enabled %}
-{% for user in site.data.repositories.github_users %}
-{% if site.data.repositories.github_users.size > 1 %}
+{% if site.repo_trophies.enabled %} {% for user in site.data.repositories.github_users %} {% if site.data.repositories.github_users.size > 1 %}
 
   <h4>{{ user }}</h4>
   {% endif %}
@@ -31,9 +29,7 @@ nav_order: 4
 
 ---
 
-{% endfor %}
-{% endif %}
-{% endif %}
+{% endfor %} {% endif %} {% endif %}
 
 {% if site.data.repositories.github_repos %}
 

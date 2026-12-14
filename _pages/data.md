@@ -7,21 +7,18 @@ nav: false
 nav_order: 5
 ---
 
-- **Chicago Crime Data**
-  The Chicago Police Department provides detailed and extensive crime data, including information on reported crimes dating back to 2001. This dataset is ideal for analyzing urban crime trends and patterns.
+- **Chicago Crime Data** The Chicago Police Department provides detailed and extensive crime data, including information on reported crimes dating back to 2001. This dataset is ideal for analyzing urban crime trends and patterns.
   - **Website**: [Chicago Data Portal](https://data.cityofchicago.org/)
   - **Direct Link to Crime Data**:
     - [Crimes - 2001 to Present](https://data.cityofchicago.org/Public-Safety/Crimes-2001-to-Present/ijzp-q8t2)
-- **New York City Crime Data**
-  The NYC Open Data portal, maintained by the NYPD, offers detailed crime data. These datasets provide historical as well as current year-to-date records of reported incidents across New York City.
+- **New York City Crime Data** The NYC Open Data portal, maintained by the NYPD, offers detailed crime data. These datasets provide historical as well as current year-to-date records of reported incidents across New York City.
 
   - **Website**: [NYC Open Data](https://opendata.cityofnewyork.us/)
   - **Direct Links to NYPD Crime Data**:
     - [NYPD Complaint Data Historic (2006–2019)](https://data.cityofnewyork.us/Public-Safety/NYPD-Complaint-Data-Historic/qgea-i56i)
     - [NYPD Complaint Data Current (2020–Present)](https://data.cityofnewyork.us/Public-Safety/NYPD-Complaint-Data-Current-Year-To-Date/5uac-w243)
 
-- **Los Angeles Crime Data**
-  The City of Los Angeles Open Data Portal, maintained by the LAPD, provides detailed crime data. This dataset includes records of crimes reported since 2010 and covers a variety of crime types.
+- **Los Angeles Crime Data** The City of Los Angeles Open Data Portal, maintained by the LAPD, provides detailed crime data. This dataset includes records of crimes reported since 2010 and covers a variety of crime types.
 
   - **Website**: [Los Angeles Open Data Portal](https://data.lacity.org/)
   - **Direct Link to LAPD Crime Data**:
@@ -50,8 +47,7 @@ nav_order: 5
     - [Reported Crimes in Detroit](https://data.detroitmi.gov/search?q=crimes&tags=public%2520safety)
     - [Crime Viewer](https://data.detroitmi.gov/pages/crime-viewer)
 
-- **UK Crime Data**
-  The UK Police Data portal aggregates crime data for England, Wales, and Northern Ireland. This resource includes data categorized by police forces and provides insights into crime outcomes and trends.
+- **UK Crime Data** The UK Police Data portal aggregates crime data for England, Wales, and Northern Ireland. This resource includes data categorized by police forces and provides insights into crime outcomes and trends.
 
   - **Website**: [UK Police Data Portal](https://data.police.uk/)
   - **Direct Links**:

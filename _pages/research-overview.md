@@ -6,15 +6,9 @@ description:
 nav: false
 ---
 
-My research lies at the intersection of **machine learning, data mining,
-and artificial intelligence**, with an emphasis on learning from complex
-spatial, temporal, and spatiotemporal data.
+My research lies at the intersection of **machine learning, data mining, and artificial intelligence**, with an emphasis on learning from complex spatial, temporal, and spatiotemporal data.
 
-I am interested in developing computational methods that improve
-predictive accuracy, model interpretability, and generalization.
-My research connects methodological developments in machine learning
-with real-world problems in environmental science, healthcare,
-and public safety.
+I am interested in developing computational methods that improve predictive accuracy, model interpretability, and generalization. My research connects methodological developments in machine learning with real-world problems in environmental science, healthcare, and public safety.
 
 ---
 
@@ -22,23 +16,15 @@ and public safety.
 
 ### Spatiotemporal Machine Learning
 
-Developing computational methods to capture spatial dependencies,
-temporal dynamics, and their interactions in complex data.
-I am particularly interested in learning representations that
-support pattern discovery and predictive modeling.
+Developing computational methods to capture spatial dependencies, temporal dynamics, and their interactions in complex data. I am particularly interested in learning representations that support pattern discovery and predictive modeling.
 
 ### Time Series Modeling and Forecasting
 
-Investigating machine learning and deep learning methods for
-multivariate time series analysis, long-lead forecasting,
-and extreme event prediction.
+Investigating machine learning and deep learning methods for multivariate time series analysis, long-lead forecasting, and extreme event prediction.
 
 ### Causal Learning and Feature Selection
 
-Investigating causal relationships and variable dependencies
-to identify informative features, reduce redundant information,
-and improve the interpretability and generalization of
-predictive models.
+Investigating causal relationships and variable dependencies to identify informative features, reduce redundant information, and improve the interpretability and generalization of predictive models.
 
 ---
 
@@ -153,13 +139,10 @@ predictive models.
 
 ## Student Projects
 
-I supervise student projects in artificial intelligence,
-machine learning, data science, and software development.
+I supervise student projects in artificial intelligence, machine learning, data science, and software development.
 
 [Explore Student Projects →](https://mogao-lab.github.io/capstones)
 
 ---
 
-For more information about our research activities, team members,
-and research resources, please visit our
-[research lab website](https://mogao-lab.github.io/).
+For more information about our research activities, team members, and research resources, please visit our [research lab website](https://mogao-lab.github.io/).

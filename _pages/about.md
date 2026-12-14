@@ -10,25 +10,17 @@ profile:
   image_circular: false
   more_info: >
 
+
 news: true
 selected_papers: false
 social: false
 ---
 
-I am an Assistant Professor in the College of Computing at
-Grand Valley State University (GVSU). My research interests
-lie in machine learning, artificial intelligence, and data mining.
+I am an Assistant Professor in the College of Computing at Grand Valley State University (GVSU). My research interests lie in machine learning, artificial intelligence, and data mining.
 
-My research focuses on developing machine learning methods
-for spatiotemporal data analysis, time series forecasting,
-and causal learning. I am particularly interested in improving
-the accuracy, reliability, and interpretability of predictive
-models for real-world applications.
+My research focuses on developing machine learning methods for spatiotemporal data analysis, time series forecasting, and causal learning. I am particularly interested in improving the accuracy, reliability, and interpretability of predictive models for real-world applications.
 
-I received my Ph.D. in Computer Science from the University
-of Massachusetts Boston. Prior to joining academia, I worked
-in the software industry, where I gained experience in web
-application development and machine learning systems.
+I received my Ph.D. in Computer Science from the University of Massachusetts Boston. Prior to joining academia, I worked in the software industry, where I gained experience in web application development and machine learning systems.
 
 ## Research Interests
 
@@ -42,11 +34,6 @@ Learn more about my [research directions and projects](/research/).
 
 ## Prospective Students
 
-I welcome motivated students interested in machine learning,
-artificial intelligence, and data mining to explore research
-opportunities with me.
+I welcome motivated students interested in machine learning, artificial intelligence, and data mining to explore research opportunities with me.
 
-Please visit our [research lab website](https://mogao-lab.github.io/)
-for more information about our research activities and projects.
-Interested students are encouraged to contact me with their
-CV and a brief description of their research interests.
+Please visit our [research lab website](https://mogao-lab.github.io/) for more information about our research activities and projects. Interested students are encouraged to contact me with their CV and a brief description of their research interests.
