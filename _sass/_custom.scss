@@ -122,6 +122,13 @@ hr {
   font-weight: 300;
 }
 
+.course-semesters {
+  color: var(--global-text-color-light);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+}
+
 // Mobile typography
 
 @media (max-width: 576px) {
