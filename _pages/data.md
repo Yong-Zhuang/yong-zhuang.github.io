@@ -12,7 +12,6 @@ nav_order: 5
   - **Website**: [Chicago Data Portal](https://data.cityofchicago.org/)
   - **Direct Link to Crime Data**:
     - [Crimes - 2001 to Present](https://data.cityofchicago.org/Public-Safety/Crimes-2001-to-Present/ijzp-q8t2)
-  
 - **New York City Crime Data**
   The NYC Open Data portal, maintained by the NYPD, offers detailed crime data. These datasets provide historical as well as current year-to-date records of reported incidents across New York City.
 
@@ -30,6 +29,7 @@ nav_order: 5
 
 - **Portland Crime Data**  
   The Portland Police Bureau provides detailed and extensive crime data, including information on reported crimes and trends. This dataset is valuable for analyzing crime patterns across Portland neighborhoods.
+
   - **Website**: [Portland Police Bureau Open Data](https://www.portland.gov/police/open-data)
   - **Direct Links to Crime Data**:
     - [Calls for Service](https://public.tableau.com/app/profile/portlandpolicebureau/viz/DispatchedCallsforService/DispatchedCalls)
@@ -37,12 +37,14 @@ nav_order: 5
 
 - **Grand Rapids Crime Data**  
   The Grand Rapids Police Department shares crime data through its transparency dashboard. This data includes reports on crime trends, calls for service, and other safety-related information for the city.
+
   - **Website**: [Grand Rapids Police Department](https://www.grandrapidsmi.gov/Government/Departments/Police-Department)
   - **Direct Links to Crime Data**:
     - [GRPD Data](https://grpd-grandrapids.hub.arcgis.com/search?groupIds=7d1304bc6c43412c87f178874d9d2fb7&q=crime)
 
 - **Detroit Crime Data**  
   The Detroit Police Department offers access to crime data via its open data portal, including detailed crime reports and public safety metrics. This dataset is ideal for understanding crime trends in Detroit.
+
   - **Website**: [Detroit Open Data Portal](https://data.detroitmi.gov/)
   - **Direct Links to Crime Data**:
     - [Reported Crimes in Detroit](https://data.detroitmi.gov/search?q=crimes&tags=public%2520safety)

@@ -1,26 +1,26 @@
-"Almeida": 
+"Almeida":
   - firstname: ["Matthew", "M."]
     url: https://www.linkedin.com/in/matthew-almeida/
 
-"Ding": 
+"Ding":
   - firstname: ["Wei", "W."]
     url: https://www.cs.umb.edu/~ding/
 
-"Chen": 
+"Chen":
   - firstname: ["Ping", "P."]
     url: https://www.cs.umb.edu/~pchen/
 
-"Morabito": 
+"Morabito":
   - firstname: ["Melissa S.", "Melissa"]
-    url:  https://www.uml.edu/fahss/criminal-justice/faculty/morabito-melissa.aspx
+    url: https://www.uml.edu/fahss/criminal-justice/faculty/morabito-melissa.aspx
 
-"Yu": 
+"Yu":
   - firstname: ["Kui"]
-    url:  https://sites.google.com/site/yukuiwebsite/
+    url: https://sites.google.com/site/yukuiwebsite/
 
-"Islam": 
+"Islam":
   - firstname: ["Shafiqul"]
-    url:  https://engineering.tufts.edu/cee/people/faculty/shafiqul-islam
+    url: https://engineering.tufts.edu/cee/people/faculty/shafiqul-islam
 
 "Crouter":
   - firstname: ["Scott E"]
@@ -40,7 +40,7 @@
 
 "Small":
   - firstname: ["David", "David L"]
-    url: https://www.linkedin.com/in/david-small-1a440936/  
+    url: https://www.linkedin.com/in/david-small-1a440936/
 
 "Wang":
   - firstname: ["Dawei"]
@@ -53,13 +53,11 @@
 "Khanal":
   - firstname: ["Nishan"]
     url: https://www.nishan.info.np/
-    
 
 "Li":
   - firstname: ["Haoyu"]
     url: https://scholar.google.com/citations?user=Iko1Z1EAAAAJ&hl=en
 
-    
 "Lu":
   - firstname: ["Zhen"]
     url: https://www.linkedin.com/in/zhen-lu-b12026127/
@@ -67,10 +65,3 @@
 "Thakuria":
   - firstname: ["Munmi"]
     url: https://www.linkedin.com/in/munmi-t-95934812b/
-
-
-
-     
-    
-
-   

@@ -1,5 +1,5 @@
 ---
-layout: page 
+layout: page
 title: News
 permalink: /news/
 order: 7

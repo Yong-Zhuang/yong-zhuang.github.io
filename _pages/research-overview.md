@@ -159,6 +159,7 @@ machine learning, data science, and software development.
 [Explore Student Projects →](https://mogao-lab.github.io/capstones)
 
 ---
+
 For more information about our research activities, team members,
 and research resources, please visit our
 [research lab website](https://mogao-lab.github.io/).
