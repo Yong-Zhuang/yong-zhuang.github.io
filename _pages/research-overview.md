@@ -45,7 +45,7 @@ Investigating causal relationships and variable dependencies to identify informa
           improving model transparency, and supporting
           data-driven decision-making.
         </p>
-        <a class="mt-auto" href="https://iadsl.github.io/vista/"
+        <a class="mt-auto" href="https://mogao-lab.github.io/vista/"
            target="_blank" rel="noopener noreferrer">
           Project Website &rarr;
         </a>
