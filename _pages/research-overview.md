@@ -34,23 +34,22 @@ Investigating causal relationships and variable dependencies to identify informa
 
   <div class="col-md-6 mb-4">
     <div class="card h-100">
-        <div class="card-body d-flex flex-column">
+      <div class="card-body d-flex flex-column">
         <h4 class="card-title">VISTA</h4>
         <h6 class="card-subtitle mb-2 text-muted">
-            Visual Analytics and Explainable AI
+          Visual Analytics and Explainable AI
         </h6>
         <p class="card-text">
-            Interactive visual analytics and data mining methods
-            for interpreting spatiotemporal prediction models,
-            improving model transparency, and supporting
-            data-driven decision-making.
+          Interactive visual analytics and data mining methods
+          for interpreting spatiotemporal prediction models,
+          improving model transparency, and supporting
+          data-driven decision-making.
         </p>
-        <a class="mt-auto"
-            href="https://iadsl.github.io/vista/"
-            target="_blank" rel="noopener noreferrer">
-            Project Website &rarr;
+        <a class="mt-auto" href="https://iadsl.github.io/vista/"
+           target="_blank" rel="noopener noreferrer">
+          Project Website &rarr;
         </a>
-        </div>
+      </div>
     </div>
   </div>
 
@@ -63,8 +62,8 @@ Investigating causal relationships and variable dependencies to identify informa
         </h6>
         <p class="card-text">
           Machine learning and predictive analytics for electronic
-          health records, patient outcome prediction, and healthcare
-          decision support.
+          health records, patient outcome prediction, personalized
+          healthcare, and clinical decision support.
         </p>
         <a class="mt-auto" href="https://mogao-lab.github.io/hope/"
            target="_blank" rel="noopener noreferrer">
@@ -77,16 +76,17 @@ Investigating causal relationships and variable dependencies to identify informa
   <div class="col-md-6 mb-4">
     <div class="card h-100">
       <div class="card-body d-flex flex-column">
-        <h4 class="card-title">Floodcast</h4>
+        <h4 class="card-title">TerraLens</h4>
         <h6 class="card-subtitle mb-2 text-muted">
-          AI for Environmental Science
+          AI for Earth and Environmental Sciences
         </h6>
         <p class="card-text">
-          Spatiotemporal machine learning for long-lead extreme
-          precipitation prediction, flood forecasting, and
-          early warning systems.
+          Spatiotemporal machine learning and geospatial data
+          analytics for understanding environmental dynamics,
+          forecasting extreme events, and assessing climate-related
+          risks.
         </p>
-        <a class="mt-auto" href="https://mogao-lab.github.io/floodcast/"
+        <a class="mt-auto" href="https://mogao-lab.github.io/terralens/"
            target="_blank" rel="noopener noreferrer">
           Project Website &rarr;
         </a>
@@ -102,9 +102,9 @@ Investigating causal relationships and variable dependencies to identify informa
           AI for Public Safety
         </h6>
         <p class="card-text">
-          Spatial data mining and predictive modeling for crime
-          hotspot identification, risk assessment, and urban
-          public safety.
+          Spatiotemporal data mining and predictive modeling
+          for crime pattern discovery, hotspot prediction,
+          risk assessment, and urban public safety.
         </p>
         <a class="mt-auto" href="https://mogao-lab.github.io/shield/"
            target="_blank" rel="noopener noreferrer">
@@ -117,22 +117,23 @@ Investigating causal relationships and variable dependencies to identify informa
   <div class="col-md-6 mb-4">
     <div class="card h-100">
       <div class="card-body d-flex flex-column">
-        <h4 class="card-title">VISIONX</h4>
+        <h4 class="card-title">NurAI</h4>
         <h6 class="card-subtitle mb-2 text-muted">
-          AI for Medical Imaging
+          AI for Nursing Education and Practice
         </h6>
         <p class="card-text">
-          Deep learning methods for retinal image analysis,
-          diabetic retinopathy detection, and interpretable
-          medical image classification.
+          AI-driven methods and intelligent tools for nursing
+          education, clinical reasoning, simulation-based learning,
+          and evidence-based nursing practice.
         </p>
-        <a class="mt-auto" href="https://mogao-lab.github.io/visionx/"
+        <a class="mt-auto" href="https://mogao-lab.github.io/nurai/"
            target="_blank" rel="noopener noreferrer">
           Project Website &rarr;
         </a>
       </div>
     </div>
   </div>
+
 </div>
 
 ---
