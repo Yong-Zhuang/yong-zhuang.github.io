@@ -37,8 +37,15 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "";
               },
-            },{id: "dropdown-lt-a-class-quot-nav-link-quot-href-quot-https-mogao-lab-github-io-floodcast-quot-target-quot-blank-quot-gt-floodcast-lt-a-gt",
-              title: "&lt;a class=&quot;nav-link&quot; href=&quot;https://mogao-lab.github.io//floodcast/&quot; target=&quot;_blank&quot;&gt;Floodcast&lt;/a&gt;",
+            },{id: "dropdown-lt-a-class-quot-nav-link-quot-href-quot-https-mogao-lab-github-io-terralens-quot-target-quot-blank-quot-gt-terralens-lt-a-gt",
+              title: "&lt;a class=&quot;nav-link&quot; href=&quot;https://mogao-lab.github.io//terralens/&quot; target=&quot;_blank&quot;&gt;TerraLens&lt;/a&gt;",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "";
+              },
+            },{id: "dropdown-lt-a-class-quot-nav-link-quot-href-quot-https-mogao-lab-github-io-nurai-quot-target-quot-blank-quot-gt-nurai-lt-a-gt",
+              title: "&lt;a class=&quot;nav-link&quot; href=&quot;https://mogao-lab.github.io//nurai/&quot; target=&quot;_blank&quot;&gt;NurAI&lt;/a&gt;",
               description: "",
               section: "Dropdown",
               handler: () => {
@@ -46,13 +53,6 @@ ninja.data = [{
               },
             },{id: "dropdown-lt-a-class-quot-nav-link-quot-href-quot-https-mogao-lab-github-io-shield-quot-target-quot-blank-quot-gt-shield-lt-a-gt",
               title: "&lt;a class=&quot;nav-link&quot; href=&quot;https://mogao-lab.github.io//shield/&quot; target=&quot;_blank&quot;&gt;SHIELD&lt;/a&gt;",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "";
-              },
-            },{id: "dropdown-lt-a-class-quot-nav-link-quot-href-quot-https-mogao-lab-github-io-visionx-quot-target-quot-blank-quot-gt-visionx-lt-a-gt",
-              title: "&lt;a class=&quot;nav-link&quot; href=&quot;https://mogao-lab.github.io//visionx/&quot; target=&quot;_blank&quot;&gt;VISIONX&lt;/a&gt;",
               description: "",
               section: "Dropdown",
               handler: () => {
@@ -562,11 +562,17 @@ ninja.data = [{
           section: "News",},{id: "news-i-am-pleased-to-serve-as-a-program-committee-member-for-the-full-research-track-of-the-35th-acm-international-conference-on-information-and-knowledge-management-cikm-2026",
           title: 'I am pleased to serve as a Program Committee Member for the Full...',
           description: "",
+          section: "News",},{id: "news-i-am-honored-to-receive-the-winter-2026-outstanding-teaching-award-in-recognition-of-excellence-in-graduate-teaching-at-grand-valley-state-university-this-student-nominated-award-is-particularly-meaningful-to-me-and-i-am-grateful-to-my-students-for-their-recognition-and-support",
+          title: 'I am honored to receive the Winter 2026 Outstanding Teaching Award in recognition...',
+          description: "",
           section: "News",},{id: "news-i-joined-the-ieee-international-conference-on-data-mining-icdm-2026-as-a-program-committee-member",
           title: 'I joined The IEEE International Conference on Data Mining (ICDM 2026) as a...',
           description: "",
           section: "News",},{id: "news-i-am-pleased-to-serve-as-a-program-committee-member-for-the-applied-research-track-of-the-35th-acm-international-conference-on-information-and-knowledge-management-cikm-2026",
           title: 'I am pleased to serve as a Program Committee Member for the Applied...',
+          description: "",
+          section: "News",},{id: "news-our-hope-geriatric-project-has-been-awarded-a-research-seed-grant-through-the-college-of-computing-and-kirkhof-college-of-nursing-coc-kcon-research-seed-grant-program-at-grand-valley-state-university-led-by-dr-yong-zhuang-pi-and-dr-kimberly-oosterhouse-co-pi-this-interdisciplinary-project-brings-together-expertise-in-artificial-intelligence-and-nursing-to-develop-ai-driven-methods-for-geriatric-healthcare-predictive-analytics-and-clinical-decision-support",
+          title: 'Our HOPE-Geriatric project has been awarded a research seed grant through the College...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
